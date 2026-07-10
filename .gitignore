@@ -1,0 +1,38 @@
+# Checkpoints y pesos de modelos (por tamaño y por política de no redistribuir derivados de datos clínicos)
+*.ckpt
+*.pt
+*.pth
+g_[0-9]*
+do_[0-9]*
+best_g_*
+
+# Audio (nunca se sube, por privacidad de datos clínicos PC-GITA/NeuroVoz)
+*.wav
+*.flac
+*.mp3
+
+# Carpetas de artefactos pesados/regenerables
+runs/
+pretrained/
+generated/
+FINETUNING/
+fine_tuning/
+inference_ckpts/
+inference_inputs/
+logs/
+*_finetune_ljs/
+official_checkpoints/
+
+# Cachés y basura de Python/Jupyter
+__pycache__/
+_pycache_/
+*.pyc
+.ipynb_checkpoints/
+
+# Backups manuales
+*.backup*
+*.bak
+
+# Sistema
+.DS_Store
+Thumbs.db

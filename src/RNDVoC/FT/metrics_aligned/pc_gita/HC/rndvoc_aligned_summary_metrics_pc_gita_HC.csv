@@ -1,0 +1,2 @@
+vocoder,dataset,group,step_name,step,n_files,mcd_mean,mcd_std,lsd_mean,lsd_std,pesq_mean,pesq_std,stoi_mean,stoi_std
+RNDVoC-LJS-official,pc_gita,HC,official_ljs,0,10,74.39154634614073,4.7735524266415235,0.42580566704273226,0.015184635746802289,3.33234326839447,0.4060903538841263,0.9604892987543338,0.0119028445067185

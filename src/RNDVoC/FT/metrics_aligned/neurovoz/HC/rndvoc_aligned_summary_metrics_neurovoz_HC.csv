@@ -1,0 +1,2 @@
+vocoder,dataset,group,step_name,step,n_files,mcd_mean,mcd_std,lsd_mean,lsd_std,pesq_mean,pesq_std,stoi_mean,stoi_std
+RNDVoC-LJS-official,neurovoz,HC,official_ljs,0,6,79.19161855690733,7.2677031781257675,0.41946891446908313,0.018044697240180537,3.2928523619969687,0.29590856728008263,0.9853938726680204,0.0038965311836777383

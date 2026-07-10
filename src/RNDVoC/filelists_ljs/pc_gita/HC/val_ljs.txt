@@ -1,0 +1,10 @@
+DUMMY1/AVPEPUDEAC0014_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0015_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0022_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0023_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0026_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0029_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0030_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0035_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0037_pataka.wav|pataka
+DUMMY1/AVPEPUDEAC0046_pataka.wav|pataka

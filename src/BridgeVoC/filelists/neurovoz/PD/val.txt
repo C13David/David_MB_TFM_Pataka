@@ -1,0 +1,6 @@
+/home/jovyan/David_TFM_Pataka/data/pataka/neurovoz/normalizado/BridgeVoC/PD/PD_PATAKA_0006.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/neurovoz/normalizado/BridgeVoC/PD/PD_PATAKA_0012.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/neurovoz/normalizado/BridgeVoC/PD/PD_PATAKA_0023.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/neurovoz/normalizado/BridgeVoC/PD/PD_PATAKA_0031.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/neurovoz/normalizado/BridgeVoC/PD/PD_PATAKA_0047.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/neurovoz/normalizado/BridgeVoC/PD/PD_PATAKA_0070.wav

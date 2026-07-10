@@ -1,0 +1,2 @@
+vocoder,dataset,group,step_name,step,n_files,mcd_mean,mcd_std,lsd_mean,lsd_std,pesq_mean,pesq_std,stoi_mean,stoi_std
+BridgeVoC,neurovoz,PD,steps000007_NFE_4_Type_sde_first_order,7,6,974.6787732293114,132.86643351990207,1.8883949915568035,0.19148724557615998,1.0571012099583943,0.019739298141319733,0.33661419750178595,0.08635684418848695

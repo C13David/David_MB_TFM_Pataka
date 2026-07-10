@@ -1,0 +1,10 @@
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0014_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0015_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0022_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0023_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0026_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0029_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0030_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0035_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0037_pataka.wav
+/home/jovyan/David_TFM_Pataka/data/pataka/pc_gita/normalizado/BridgeVoC/HC/AVPEPUDEAC0046_pataka.wav
