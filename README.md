@@ -66,14 +66,53 @@ ajustados a los corpus PC-GITA y NeuroVoz; sin modificaciones sustanciales de la
 
 ## Reproducibilidad
 
-Los pesos preentrenados, checkpoints y audio generado necesarios para reproducir completamente
-los experimentos se encuentran en el entorno JupyterHub de la UPM
-(`/home/jovyan/David_TFM_Pataka/`). Este repositorio documenta el código y los resultados
-agregados derivados de dichos experimentos.
+Este repositorio contiene el código y los resultados agregados. Para reproducir los experimentos
+completos son necesarios tres tipos de elementos externos, no incluidos por privacidad y tamaño:
+
+### 1. Corpus clínicos
+- **PC-GITA**: solicitar acceso a través del acuerdo de uso de datos (DUA) correspondiente a la
+  Universidad de Antioquia / grupo GITA. Los identificadores de sujeto usados en este repo
+  (`filelists/pc_gita/`) siguen la nomenclatura oficial del corpus (`AVPEPUDEAC####`).
+- **NeuroVoz**: solicitar acceso según el procedimiento del proveedor del corpus. Los
+  identificadores usados en este repo (`HC_PATAKA_####`, `PD_PATAKA_####`) son códigos internos
+  de este TFM, no los identificadores originales del corpus.
+
+Una vez obtenido el audio, debe organizarse siguiendo la estructura esperada por los notebooks de
+`preparacion_data/` (normalización DDK y resampling específico por vocoder).
+
+### 2. Pesos preentrenados de los vocoders base
+- **BigVSAN**: checkpoints oficiales (1M y 10M pasos, 24 kHz) disponibles en Zenodo, ver el
+  repositorio oficial de BigVSAN para el enlace vigente.
+- **BridgeVoC**: pesos preentrenados publicados en el repositorio oficial
+  (https://github.com/Andong-Li-speech/BridgeVoC), sección de pesos/checkpoints.
+- **RNDVoC**: pesos preentrenados publicados en el repositorio oficial
+  (https://github.com/Andong-Li-speech/RNDVoC).
+- **QGAN**: no parte de pesos preentrenados externos; se entrena desde cero (`scratch`) sobre los
+  corpus clínicos con la configuración `config2_smalldata.json`.
+
+Colocar los pesos descargados en las carpetas `pretrained/` correspondientes de cada vocoder
+(excluidas de este repo vía `.gitignore`).
+
+### 3. Checkpoints entrenados en este TFM
+Los checkpoints resultantes del entrenamiento/fine-tuning sobre PC-GITA y NeuroVoz (carpetas
+`runs/`, `fine_tuning/`, `inference_ckpts/`) se conservan en el entorno JupyterHub de la UPM
+(`/home/jovyan/David_TFM_Pataka/`) y no se redistribuyen públicamente por tratarse de modelos
+derivados de datos clínicos.
+
+### Pasos generales para reproducir un experimento
+1. Obtener y organizar el corpus correspondiente (ver punto 1).
+2. Descargar los pesos preentrenados del vocoder base cuando aplique (ver punto 2).
+3. Ejecutar el notebook/script de preparación de datos en `preparacion_data/`.
+4. Ejecutar el script de entrenamiento correspondiente, por ejemplo:
+   `src/BigVSAN/scripts/train_bigvsan_pcgita_hc.sh`
+5. Ejecutar el script de inferencia equivalente, por ejemplo:
+   `src/BigVSAN/scripts/infer_bigvsan_pcgita_hc.sh`
+6. Calcular métricas con los scripts de `metrics/` o los notebooks `Metricas.ipynb` /
+   `Resultados_finales.ipynb`.
 
 Dependencias: ver `src/QGAN/QVocoder/requirements_final.txt` como referencia parcial.
 *(Pendiente: generar un `requirements.txt` / `environment.yml` consolidado para el proyecto completo.)*
 
 ## Cita
 
-Si utilizas este código, por favor cita el TFM correspondiente (UPM, MUIA, 2026).
+Si utilizas este código, por favor cita el trabajo.
